@@ -1,4 +1,11 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "outputDirectory": "dist"
+  "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "destination": "https://jjta-buzzo-preview.dusky-trout-9983.chatgpt.site/:path*",
+      "permanent": false
+    }
+  ]
 }
