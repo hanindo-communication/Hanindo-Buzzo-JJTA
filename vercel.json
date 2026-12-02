@@ -3,6 +3,11 @@
   "outputDirectory": "dist",
   "redirects": [
     {
+      "source": "/",
+      "destination": "https://jjta-buzzo-preview.dusky-trout-9983.chatgpt.site/",
+      "permanent": false
+    },
+    {
       "source": "/:path*",
       "destination": "https://jjta-buzzo-preview.dusky-trout-9983.chatgpt.site/:path*",
       "permanent": false
